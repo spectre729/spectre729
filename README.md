@@ -10,14 +10,15 @@
 
 ### 🚀 About Me
 
-I'm an MEng candidate in computer science at Cornell University, graduating this December! After that, I hope to land a full-time software engineer role where I can learn to build software with AI. I am a big sports fan, particularly sports teams from the Philadelphia area.   
+I'm an MEng candidate in computer science at Cornell University, graduating this December! After that, I hope to land a full-time software engineer role where I can learn to build software with AI. I am a big sports fan, particularly sports teams from the Philadelphia area. I also watch WWE and am a gamer, though I am not great at it. 
 Oh, and I play War Robots, you may have seen me somewhere...
 
 🔭 &nbsp;I'm currently working on **A discord bot for finding War Robots giveaways on YouTube**  
 🌱 &nbsp;I'm currently learning **building a instagram clone**  
 🤔 &nbsp;I'm looking for help with **everything**  
 😄 &nbsp;Pronouns: **he/him**  
-⚡ &nbsp;Fun fact: **Steven He (the emotional damage guy) follows me on Instagram. I don't know why**
+⚡ &nbsp;Fun fact: **Steven He (the emotional damage guy) follows me on Instagram. I don't know why**    
+💭 &nbsp;Dreams: **Create a gaming channel, travel the world, do some thrill-seeking stuff**
 
 ### 🛠️ Tech Stack
 
