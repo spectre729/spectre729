@@ -1,72 +1,115 @@
-<p align="center">
-  <a href="https://github.com/spectre729">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=f74902&fontSize=54&height=90&width=666&text=Hello!%20I'm%20Dennis!" alt="Hello! I&#39;m Dennis!" />
-  </a>
-</p>
+<div align="center">
+
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · spectre729</sub></p>
+<h1>Dennis Chen</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Software Engineer, MEng in CS, Cornell University </p>
+<p><strong>● Always Learning, Always Exploring</strong></p>
+
+<p><a href="https://github.com/spectre729">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/70907140?u=6d9b0da34fe718e8c09dd214aab0aa31ae4b438a&amp;v=4" width="180" alt="Dennis Chen GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · Python · HTML</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>10 repositories · 1 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>401 contributions · 107 active days</p></td>
+</tr>
+</table>
+
+<p><sub>MEng candidate at Cornell University in Computer Science; always learning, always exploring</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>10</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>401</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>2</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=ff7b72&center=true&vCenter=true&width=900&height=44&lines=I'm%20an%20Meng%20candidate%20in%20Computer%20Science%20at%20Cornell%20University;and%20I'm%20planning%20to%20be%20a%20full-time%20software%20engineer!" alt="Typing headlines" />
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=spectre729"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=spectre729&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F70907140%3Fu%3D6d9b0da34fe718e8c09dd214aab0aa31ae4b438a%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=spectre729&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F70907140%3Fu%3D6d9b0da34fe718e8c09dd214aab0aa31ae4b438a%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Dennis Chen GitHub proof metrics" />
+</picture></a>
 </p>
 
-### 🚀 About Me
+<h2>Selected work</h2>
 
-I'm an MEng candidate in computer science at Cornell University, graduating this December! After that, I hope to land a full-time software engineer role where I can learn to build software with AI. I am a big sports fan, particularly sports teams from the Philadelphia area. I also watch WWE and am a gamer, though I am not great at it. 
-Oh, and I play War Robots, you may have seen me somewhere...
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=spectre729&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F70907140%3Fu%3D6d9b0da34fe718e8c09dd214aab0aa31ae4b438a%26v%3D4&repos=spectre729%2Finfo-5940-final%2Cspectre729%2FCS3110-Final-Project%2Cspectre729%2Fwr-giveaway-finder.github.io%2Cspectre729%2Fcs_3780_final&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=spectre729&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F70907140%3Fu%3D6d9b0da34fe718e8c09dd214aab0aa31ae4b438a%26v%3D4&repos=spectre729%2Finfo-5940-final%2Cspectre729%2FCS3110-Final-Project%2Cspectre729%2Fwr-giveaway-finder.github.io%2Cspectre729%2Fcs_3780_final&v=recruiter-projects-1&mode=dark" width="100%" alt="Dennis Chen selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/spectre729/info-5940-final">info-5940-final</a></h3>
+<p>An AI Agent that finds jobs and internship for college students. This is the final project for Cornell's INFO 5940 FA26</p>
+<p><sub>Python · ⭐ 1 · 🍴 0</sub></p>
+<p><a href="https://github.com/spectre729/info-5940-final">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-🔭 &nbsp;I'm currently working on **A discord bot for finding War Robots giveaways on YouTube, and an AI Agent that finds jobs and internships for college students**  
-🌱 &nbsp;I'm currently learning **building a instagram clone**  
-🤔 &nbsp;I'm looking for help with **everything**  
-😄 &nbsp;Pronouns: **he/him**  
-⚡ &nbsp;Fun fact: **Steven He (the emotional damage guy) follows me on Instagram. I don't know why**    
-💭 &nbsp;Dreams: **Create a gaming channel, travel the world, do some thrill-seeking stuff, fly business class on Cathay Pacific, fly aboard a A380**
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/spectre729/CS3110-Final-Project">CS3110-Final-Project</a></h3><p>Code for CS 3110 Final Project. The original repository is not available for view for anyone outside of the Cornell Community so I created this.</p><p><sub>OCaml · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/spectre729/wr-giveaway-finder.github.io">wr-giveaway-finder.github.io</a></h3><p>Landing Page to the discord bot, check it out!</p><p><sub>HTML · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/spectre729/cs_3780_final">cs_3780_final</a></h3><p>CS 3780 Creative Final Project</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-### 🛠️ Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white" alt="DynamoDB" />
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white" alt="AWS" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
-</p>
-
-### 🔗 Connect With Me
-
-<p align="left">
-  <a href="https://spectre729.github.io/"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-</p>
-
-### 📊 GitHub Stats
+<h2>Technical toolkit</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api?username=spectre729&show_icons=true&theme=tokyonight&title_color=f74902&icon_color=f74902&hide_border=true&bg_color=00000000&count_private=true" alt="stats" />
-  <img height="165" src="https://github-readme-stats-five-sigma-99.vercel.app/api/top-langs/?username=spectre729&layout=compact&theme=tokyonight&title_color=f74902&icon_color=f74902&hide_border=true&bg_color=00000000&langs_count=8" alt="top langs" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=spectre729&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F70907140%3Fu%3D6d9b0da34fe718e8c09dd214aab0aa31ae4b438a%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=spectre729&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F70907140%3Fu%3D6d9b0da34fe718e8c09dd214aab0aa31ae4b438a%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Dennis Chen technology stack" />
+</picture>
 </p>
 
-### 📈 Contribution Graph
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>40% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>36% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>7% of public code</sub></td>
+<td width="20%" align="center"><strong>OCaml</strong><br /><sub>7% of public code</sub></td>
+<td width="20%" align="center"><strong>C++</strong><br /><sub>4% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph-gold-gamma.vercel.app/graph?username=spectre729&bg_color=00000000&color=f74902&line=f74902&point=c9d1d9&area=true&hide_border=true" alt="activity graph" />
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=spectre729&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F70907140%3Fu%3D6d9b0da34fe718e8c09dd214aab0aa31ae4b438a%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=spectre729&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F70907140%3Fu%3D6d9b0da34fe718e8c09dd214aab0aa31ae4b438a%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Dennis Chen contribution activity" />
+</picture>
 </p>
 
-### 💭 Dev Quote
+<hr />
 
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
-</p>
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/spectre729">GitHub</a></td>
+</tr>
+</table>
 
----
-<p align="center"><i>⭐️ From <a href="https://github.com/spectre729">spectre729</a></i></p>
+<p align="center"><sub>Dennis Chen · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=spectre729">GitSkins</a></sub></p>
