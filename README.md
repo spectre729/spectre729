@@ -18,7 +18,7 @@ Oh, and I play War Robots, you may have seen me somewhere...
 🤔 &nbsp;I'm looking for help with **everything**  
 😄 &nbsp;Pronouns: **he/him**  
 ⚡ &nbsp;Fun fact: **Steven He (the emotional damage guy) follows me on Instagram. I don't know why**    
-💭 &nbsp;Dreams: **Create a gaming channel, travel the world, do some thrill-seeking stuff, fly business class on Cathay Pacific, fly aboard a A380**
+💭 &nbsp;Dreams: **Create a gaming channel and stream, travel the world, do some thrill-seeking stuff, fly business class on Cathay Pacific, fly aboard a A380**
 
 ### 🛠️ Tech Stack
 
